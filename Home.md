@@ -34,7 +34,7 @@ Manages the lifecycle of compute instances in an OpenStack environment. Responsi
 There are various extensions. You can get more information which extensions are installed by using the `.api_extensions` method on the OpenStack connection object. The following extensions are implemented:
 
 * [[Volumes]] (attach/detach volumes) 
-* [[Floating IPs]] (managing floating IPs and attach/detach them to instanced
+* [[Floating IPs]] (managing floating IPs and attach/detach them to instances)
 * [[Security Groups]] (managing security groups)
 * [[Keypairs]] (managing public/private keypairs)
 
