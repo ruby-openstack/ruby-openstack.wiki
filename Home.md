@@ -1,16 +1,36 @@
-Ruby Openstack Compute, Object-Store, Block Storage and Network bindings for the [OpenStack API](http://api.openstack.org/api-reference.html). It supports Keystone Authentication (v1.0 and v2.0), Nova and Swift.
+Ruby OpenStack Compute, Object-Store, Block Storage and Network bindings for the [OpenStack API](http://api.openstack.org/api-reference.html). It supports Keystone Authentication (v1.0 and v2.0), Nova and Swift.
 
 # Getting Started
+To use this gem, the first Step is to install it with `gem install openstack` or add it to your `Gemfile`:
 
-# Oen Stack Projects
+```
+gem 'openstack', '1.1.2'
+```
 
-## Keystone
-[[Authentication]]
+Next you need to open a new connection and [[authenticate|Authentication]] on your OpenStack infrastructure. For this, you can use Keystone Identity version 1.0 or [version 2.0](http://developer.openstack.org/api-ref-identity-v2.html#authenticate-v2.0) with password- or token-authentication. Version 3.0 is not implemented yet.
+
+```
+ooenstack = OpenStack::Connection.create({
+    :username => "mail@example.com",
+    :api_key=>"secureP433word",
+    :auth_method=>"password",
+    :auth_url => "https://example.com:13327/v2.0/",
+    :authtenant_name =>"mail@example.com-default-tenant",
+    :service_type=>"compute"})
+```
+
+After that, you can use the [[Compute]] API (see the `:service_type` specification in the example above). Keep in mind that you have to open a new connection for different OpenStack projects and different tasks (network, object storage, ...).
+
+```
+openstack.servers
+=> []
+```
+# OpenStack Projects
 
 ## Nova
-[[Compute]]
+Manages the lifecycle of compute instances in an OpenStack environment. Responsibilities include spawning, scheduling and decomissioning of machines on demand. [[more ...|Compute]]
 
-## Extensions
+### Extensions
 
   # Get info on extensions offered by the given OpenStack provider:
   >> os.api_extensions
