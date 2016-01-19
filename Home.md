@@ -25,9 +25,10 @@ After that, you can use the [[Compute]] API (see the `:service_type` specificati
 compute.servers
 => []
 ```
-# OpenStack Projects
+# OpenStack core services
+OpenStack is composed from various core services (independent projects). What is available for you is dependent on your infrastructure. This gem supports (except Glance) all core services from OpenStack and in addition the widely used extensions.
 
-## Nova
+## Nova (Compute)
 Manages the lifecycle of compute instances in an OpenStack environment. Responsibilities include spawning, scheduling and decommissioning of machines on demand. [[more ...|Compute]]
 
 ### Extensions
@@ -38,17 +39,14 @@ There are various extensions. You can get more information which extensions are 
 * [[Security Groups]] (managing security groups)
 * [[Keypairs]] (managing public/private keypairs)
 
-## Neutron (Quantum)
+## Neutron/Quantum (Network)
 Enables network connectivity as a service for other OpenStack services, such as OpenStack Compute. Provides an API for users to define networks and the attachments into them. Has a pluggable architecture that supports many popular networking vendors and technologies. [[more ...|Network]]
 
-## Swift
+## Swift (Object Storage)
 Stores and retrieves arbitrary unstructured data objects via a RESTful, HTTP based API. It is highly fault tolerant with its data replication and scale out architecture. Its implementation is not like a file server with mountable directories. [[more ...|Object Storage]]
 
-## Cinder
+## Cinder (Block Storage)
 Provides persistent block storage to running instances. Its pluggable driver architecture facilitates the creation and management of block storage devices. [[more ...|Block Storage]]
-
-## Glance
-Not implemented
 
 # Authors
 * Marios Andreou (marios@redhat.com)
