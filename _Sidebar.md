@@ -12,6 +12,7 @@ Core Services
 * [[Cinder|Block Storage]]
 
 The project
+* [[Developer]]
 * [Changelog](https://github.com/ruby-openstack/ruby-openstack/blob/master/CHANGELOG)
 * [License](https://github.com/ruby-openstack/ruby-openstack/blob/master/COPYING)
 * [Authors](https://github.com/ruby-openstack/ruby-openstack/blob/master/AUTHORS)
