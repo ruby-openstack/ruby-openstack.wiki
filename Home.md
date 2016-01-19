@@ -55,7 +55,7 @@ Provides persistent block storage to running instances. Its pluggable driver arc
 * Aaron Fischer (aaron.fischer@marbis.net)
 * Alexander Birkner (alexander.birkner@marbis.net)
 
-Initial code checkin on May 23rd 2012 - code refactored from and based on the Rackspace [Cloud Servers gem](https://github.com/rackspace/ruby-openstack-compute) and [Rackspace Cloud Files gem](https://github.com/rackspace/ruby-cloudfiles). Since Nov 2015 maintained by [Marbis GmbH](http://nitrado.net/).
+Initial code checkin on May 23rd 2012 - code refactored from and based on the Rackspace [Cloud Servers gem](https://github.com/rackspace/ruby-openstack-compute) and [Rackspace Cloud Files gem](https://github.com/rackspace/ruby-cloudfiles). Since Nov 2015 maintained by [Marbis GmbH](http://nitrado.net/). If you want to contribute code, make sure you read the [[developer|Developer]] guidelines before.
 
 # License
 
