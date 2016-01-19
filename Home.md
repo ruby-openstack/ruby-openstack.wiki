@@ -10,7 +10,7 @@ gem 'openstack', '1.1.2'
 Next you need to open a new connection and [[authenticate|Authentication]] on your OpenStack infrastructure. For this, you can use Keystone Identity version 1.0 or [version 2.0](http://developer.openstack.org/api-ref-identity-v2.html#authenticate-v2.0) with password- or token-authentication. Version 3.0 is not implemented yet.
 
 ```
-ooenstack = OpenStack::Connection.create({
+compute = OpenStack::Connection.create({
     :username => "mail@example.com",
     :api_key=>"secureP433word",
     :auth_method=>"password",
@@ -22,28 +22,21 @@ ooenstack = OpenStack::Connection.create({
 After that, you can use the [[Compute]] API (see the `:service_type` specification in the example above). Keep in mind that you have to open a new connection for different OpenStack projects and different tasks (network, object storage, ...).
 
 ```
-openstack.servers
+compute.servers
 => []
 ```
 # OpenStack Projects
 
 ## Nova
-Manages the lifecycle of compute instances in an OpenStack environment. Responsibilities include spawning, scheduling and decomissioning of machines on demand. [[more ...|Compute]]
+Manages the lifecycle of compute instances in an OpenStack environment. Responsibilities include spawning, scheduling and decommissioning of machines on demand. [[more ...|Compute]]
 
 ### Extensions
+There are various extensions. You can get more information which extensions are installed by using the `.api_extensions` method on the OpenStack connection object. The following extensions are implemented:
 
-  # Get info on extensions offered by the given OpenStack provider:
-  >> os.api_extensions
-  => { :os-keypairs     =>  { :links=>[], :updated=>"2011-08-08T00:00:00+00:00", :description=>"Keypair Support",
-                              :namespace=>"http://docs.openstack.org/ext/keypairs/api/v1.1", :name=>"Keypairs",
-                              :alias=>"os-keypairs" },
-       :os-floating_ips =>  { :links=>[], :updated=>"2011-06-16T00:00:00+00:00", :description=>"Floating IPs support",
-                              :namespace=>"http://docs.openstack.org/ext/floating_ips/api/v1.1", :name=>"Floating_ips", :alias=>"os-floating-ips"},
-        ... }
-* [[Volumes]]
-* [[Floating IPs]]
-* [[Security Groups]]
-* [[Keypairs]] 
+* [[Volumes]] (attach/detach volumes) 
+* [[Floating IPs]] (managing floating IPs and attach/detach them to instanced
+* [[Security Groups]] (managing security groups)
+* [[Keypairs]] (managing public/private keypairs)
 
 ## Neutron (Quantum)
 [[Network]]
