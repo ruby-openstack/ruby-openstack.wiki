@@ -37,7 +37,7 @@ cd /opt/devstack
 ./stack.sh
 ```
 
-The first start will take a little while. If the startup-process crashes, you probably need to install additional software on your Ubuntu installation. If all went well, the script starts a screen session with all services and exits.
+The first start will take a little while. If the startup-process crashes, you probably need to install additional software on your Ubuntu installation. If all went well, the script starts a screen session with all services and exits. If you want to shutdown the cluster (making changes on the local.conf), use the ```unstack.sh``` script.
 
 # Testing
 
