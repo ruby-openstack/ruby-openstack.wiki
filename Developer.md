@@ -60,3 +60,6 @@ Running a single test case:
 cd test/unit
 ruby servers_test.rb
 ```
+
+# Working with the console
+To use irb to test out some concepts or code snippets, run ``bundle console`` inside the project folder to preload the source.
