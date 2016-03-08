@@ -17,23 +17,23 @@ Other parameters for the create method:
 ```
 irb> require 'openstack'
 irb> compute = OpenStack::Connection.create({
-  :username => "herp@derp.net",
-  :api_key=>"1234abcd", 
-  :auth_method=>"password",
-  :auth_url => "https://cloud:5000/v2.0/",
-  :authtenant_name =>"herp@derp.net-default-tenant",
-  :service_type=>"compute"})
+  username: "admin",
+  api_key: "p4ssw0rd", 
+  auth_method: "password",
+  auth_url: "https://cloud:5000/v2.0/",
+  authtenant_name: "project-1",
+  service_type: "compute"})
 irb> compute.authok?
 => true
 ```
 
 ## Auth with a key
 ```
-irb> compute = OpenStack::Connection.create({
-  :username => "AWHFDADHJ32EL6V23GFK",
-  :api_key=>"jd823jFDJEY2/82jfhYteG52AKJAUEY184JHRfeR",
-  :auth_method=> "key",
-  :auth_url => "https://regionerer-g.go-bar.identity.dacloudfoo.herpy:13327/v2.0/",
-  :authtenant_id =>"482195756462871",
-  :service_type=>"object-store"})
+irb> object_store = OpenStack::Connection.create({
+  username: "admin",
+  api_key: "key-hash-here", 
+  auth_method: "key",
+  auth_url: "https://cloud:5000/v2.0/",
+  authtenant_name: "project-1",
+  service_type: "object-store"})
 ```
