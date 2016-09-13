@@ -4,7 +4,7 @@ Ruby OpenStack Compute, Object-Store, Block Storage and Network bindings for the
 To use this gem, the first Step is to install it with `gem install openstack` or add it to your `Gemfile`:
 
 ```
-gem 'openstack', '2.0.0'
+gem 'openstack'
 ```
 
 Next you need to open a new connection and [[authenticate|Authentication]] on your OpenStack infrastructure. For this, you can use Keystone Identity version 1.0 or [version 2.0](http://developer.openstack.org/api-ref-identity-v2.html#authenticate-v2.0) with password- or token-authentication. Version 3.0 is not implemented yet.
