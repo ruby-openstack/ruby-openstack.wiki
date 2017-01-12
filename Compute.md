@@ -2,7 +2,7 @@ See the class definitions for documentation on specific methods and operations.
 
   require 'openstack'
 
-  os = OpenStack::Connection.create(:username => USERNAME, :api_key => API_KEY, :authtenant => TENANT, :auth_url => API_URL, :service_type => "compute")
+  >> os = OpenStack::Connection.create(:username => USERNAME, :api_key => API_KEY, :authtenant => TENANT, :auth_url => API_URL, :service_type => "compute")
 
   # Get a listing of all current servers
   >> os.servers
