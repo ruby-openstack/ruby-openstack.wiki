@@ -1,3 +1,4 @@
+```
   quantum = OpenStack::Connection.create({:username => "admin",  :api_key=>"le-password", :auth_method=>"password",  :auth_url => "http://192.168.1.21:5000/v2.0/", :authtenant_name =>"admin",  :service_type=>"network"})
 
   #Create a network:
@@ -44,3 +45,4 @@
   #Delete a Port:
   >> quantum.delete_port("f0db2c95-9449-4eb3-8b12-c66b23c8de41")
   => true
+```
